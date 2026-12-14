@@ -1,0 +1,23 @@
+{
+  "name": "tcpdf-js-core",
+  "version": "7.0.33-js.1",
+  "description": "JavaScript (Node.js) core port of TCPDF: generate PDF documents with a TCPDF-compatible API.",
+  "type": "module",
+  "main": "tcpdf.js",
+  "exports": {
+    ".": "./tcpdf.js"
+  },
+  "scripts": {
+    "test": "node --test tcpdf.test.js",
+    "example": "node example_001.js"
+  },
+  "license": "LGPL-3.0-or-later",
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "pdf",
+    "tcpdf",
+    "pdf-generator"
+  ]
+}
