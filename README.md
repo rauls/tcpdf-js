@@ -1,7 +1,8 @@
 # TCPDF JavaScript (Node.js) core port
 
-A JavaScript conversion of `../tcpdf.php` (TCPDF 7.0.33) for Node.js,
-living in `javascript/` next to the PHP original.
+A JavaScript conversion of `tcpdf.php` ([TCPDF 7.0.33](https://github.com/tecnickcom/TCPDF)) for Node.js,
+from the PHP original. Older version was choosen first as its simpler
+and still very feature packed.
 
 The PHP file is a 294-method compatibility facade over the external
 `tc-lib-pdf` engine, so a line-by-line transliteration would produce
